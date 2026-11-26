@@ -1,0 +1,268 @@
+{
+  "n_stocks": 10,
+  "n_return_days": 503,
+  "date_range": [
+    "2024-11-04",
+    "2026-10-07"
+  ],
+  "risk_free_rate_pct": 6.5,
+  "portfolios": {
+    "equal_weight": {
+      "name": "Equal_Weight",
+      "ann_return_pct": 0.95,
+      "ann_volatility_pct": 11.87,
+      "sharpe_ratio": -0.467,
+      "weights": {
+        "DRREDDY.NS": 0.1,
+        "HDFCBANK.NS": 0.1,
+        "HINDUNILVR.NS": 0.1,
+        "ICICIBANK.NS": 0.1,
+        "INFY.NS": 0.1,
+        "ITC.NS": 0.1,
+        "RELIANCE.NS": 0.1,
+        "SUNPHARMA.NS": 0.1,
+        "TATAMOTORS.NS": 0.1,
+        "TCS.NS": 0.1
+      }
+    },
+    "min_variance": {
+      "name": "Min_Variance",
+      "ann_return_pct": 6.05,
+      "ann_volatility_pct": 10.66,
+      "sharpe_ratio": -0.042,
+      "weights": {
+        "DRREDDY.NS": 0.0444,
+        "HDFCBANK.NS": 0.111,
+        "HINDUNILVR.NS": 0.1697,
+        "ICICIBANK.NS": 0.0,
+        "INFY.NS": 0.0,
+        "ITC.NS": 0.2807,
+        "RELIANCE.NS": 0.091,
+        "SUNPHARMA.NS": 0.1514,
+        "TATAMOTORS.NS": 0.026,
+        "TCS.NS": 0.1257
+      }
+    },
+    "max_sharpe": {
+      "name": "Max_Sharpe",
+      "ann_return_pct": 17.15,
+      "ann_volatility_pct": 13.8,
+      "sharpe_ratio": 0.772,
+      "weights": {
+        "DRREDDY.NS": 0.0,
+        "HDFCBANK.NS": 0.0,
+        "HINDUNILVR.NS": 0.6986,
+        "ICICIBANK.NS": 0.0,
+        "INFY.NS": 0.0,
+        "ITC.NS": 0.1371,
+        "RELIANCE.NS": 0.0,
+        "SUNPHARMA.NS": 0.0,
+        "TATAMOTORS.NS": 0.0,
+        "TCS.NS": 0.1643
+      }
+    }
+  },
+  "frontier": [
+    {
+      "ann_return_pct": 6.051,
+      "ann_volatility_pct": 10.664
+    },
+    {
+      "ann_return_pct": 6.406,
+      "ann_volatility_pct": 10.667
+    },
+    {
+      "ann_return_pct": 6.761,
+      "ann_volatility_pct": 10.674
+    },
+    {
+      "ann_return_pct": 7.116,
+      "ann_volatility_pct": 10.686
+    },
+    {
+      "ann_return_pct": 7.472,
+      "ann_volatility_pct": 10.704
+    },
+    {
+      "ann_return_pct": 7.827,
+      "ann_volatility_pct": 10.726
+    },
+    {
+      "ann_return_pct": 8.182,
+      "ann_volatility_pct": 10.752
+    },
+    {
+      "ann_return_pct": 8.537,
+      "ann_volatility_pct": 10.784
+    },
+    {
+      "ann_return_pct": 8.892,
+      "ann_volatility_pct": 10.82
+    },
+    {
+      "ann_return_pct": 9.248,
+      "ann_volatility_pct": 10.86
+    },
+    {
+      "ann_return_pct": 9.603,
+      "ann_volatility_pct": 10.906
+    },
+    {
+      "ann_return_pct": 9.958,
+      "ann_volatility_pct": 10.956
+    },
+    {
+      "ann_return_pct": 10.313,
+      "ann_volatility_pct": 11.011
+    },
+    {
+      "ann_return_pct": 10.668,
+      "ann_volatility_pct": 11.072
+    },
+    {
+      "ann_return_pct": 11.024,
+      "ann_volatility_pct": 11.137
+    },
+    {
+      "ann_return_pct": 11.379,
+      "ann_volatility_pct": 11.209
+    },
+    {
+      "ann_return_pct": 11.734,
+      "ann_volatility_pct": 11.288
+    },
+    {
+      "ann_return_pct": 12.089,
+      "ann_volatility_pct": 11.374
+    },
+    {
+      "ann_return_pct": 12.444,
+      "ann_volatility_pct": 11.467
+    },
+    {
+      "ann_return_pct": 12.8,
+      "ann_volatility_pct": 11.566
+    },
+    {
+      "ann_return_pct": 13.155,
+      "ann_volatility_pct": 11.671
+    },
+    {
+      "ann_return_pct": 13.51,
+      "ann_volatility_pct": 11.782
+    },
+    {
+      "ann_return_pct": 13.865,
+      "ann_volatility_pct": 11.899
+    },
+    {
+      "ann_return_pct": 14.221,
+      "ann_volatility_pct": 12.022
+    },
+    {
+      "ann_return_pct": 14.576,
+      "ann_volatility_pct": 12.151
+    },
+    {
+      "ann_return_pct": 14.931,
+      "ann_volatility_pct": 12.285
+    },
+    {
+      "ann_return_pct": 15.286,
+      "ann_volatility_pct": 12.424
+    },
+    {
+      "ann_return_pct": 15.641,
+      "ann_volatility_pct": 12.569
+    },
+    {
+      "ann_return_pct": 15.997,
+      "ann_volatility_pct": 12.727
+    },
+    {
+      "ann_return_pct": 16.352,
+      "ann_volatility_pct": 12.959
+    },
+    {
+      "ann_return_pct": 16.707,
+      "ann_volatility_pct": 13.279
+    },
+    {
+      "ann_return_pct": 17.062,
+      "ann_volatility_pct": 13.682
+    },
+    {
+      "ann_return_pct": 17.417,
+      "ann_volatility_pct": 14.159
+    },
+    {
+      "ann_return_pct": 17.773,
+      "ann_volatility_pct": 14.703
+    },
+    {
+      "ann_return_pct": 18.128,
+      "ann_volatility_pct": 15.319
+    }
+  ],
+  "theory_vs_experiment": {
+    "equal_weight": {
+      "name": "Equal_Weight",
+      "theo_daily_var": 5.5899194478325074e-05,
+      "obs_daily_var": 5.589919447832507e-05,
+      "abs_var_diff": 6.776263578034403e-21,
+      "theo_ann_vol_pct": 11.869,
+      "obs_ann_vol_pct": 11.869,
+      "boot_95_ci_vol_pct": [
+        11.02,
+        12.76
+      ],
+      "shapiro_p": 0.02410330777034735,
+      "jarque_bera_p": 0.0016246005360959082,
+      "excess_kurtosis": 0.768,
+      "theo_normal_3sig_pct": 0.27,
+      "obs_3sig_pct": 0.8
+    },
+    "min_variance": {
+      "name": "Min_Variance",
+      "theo_daily_var": 4.511911304044165e-05,
+      "obs_daily_var": 4.511911304044165e-05,
+      "abs_var_diff": 0.0,
+      "theo_ann_vol_pct": 10.663,
+      "obs_ann_vol_pct": 10.663,
+      "boot_95_ci_vol_pct": [
+        9.88,
+        11.44
+      ],
+      "shapiro_p": 0.003665257630914836,
+      "jarque_bera_p": 1.2998811291186324e-05,
+      "excess_kurtosis": 1.036,
+      "theo_normal_3sig_pct": 0.27,
+      "obs_3sig_pct": 0.8
+    },
+    "max_sharpe": {
+      "name": "Max_Sharpe",
+      "theo_daily_var": 7.554661219571158e-05,
+      "obs_daily_var": 7.554661219571159e-05,
+      "abs_var_diff": 1.3552527156068805e-20,
+      "theo_ann_vol_pct": 13.798,
+      "obs_ann_vol_pct": 13.798,
+      "boot_95_ci_vol_pct": [
+        12.65,
+        15.02
+      ],
+      "shapiro_p": 7.252633005804425e-06,
+      "jarque_bera_p": 1.138613597403233e-13,
+      "excess_kurtosis": 1.686,
+      "theo_normal_3sig_pct": 0.27,
+      "obs_3sig_pct": 1.19
+    }
+  },
+  "dsa_benchmark": {
+    "n_points": 50000,
+    "window": 126,
+    "deque_seconds": 0.06673,
+    "naive_seconds": 1.13732,
+    "speedup": 17.04,
+    "max_abs_diff": 9.71445146547012e-16
+  }
+}
